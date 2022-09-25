@@ -33,7 +33,7 @@ Times out a member (for up to 28 days) and DMs them (or not)
 * **timeout_length_days:** Length of the timeout in days (28 days max.)
 * **timeout_length_hours:** Length of the timeout in hours
 * **timeout_length_minutes:** Length of the timeout in minutes
-* **reason:** Reason for timing out the user. This is the one that will be displayed in the Audit Log but also DM'd if dm is at True. By default no reason.
+* **reason:** Reason for timing out the user. This is the one that will be displayed in the Audit Log but also DM'd to the member if dm is at True. By default no reason.
 * **dm:** Sets if the user will be DM'd about the time out. False by default.
 
 ***
@@ -47,7 +47,7 @@ Kicks a member and DMs them (or not)
 
 *Parameters:*
 * **member:** Member to be kicked (required)
-* **reason:** Reason for kicking the user. This is the one that will be displayed in the Audit Log but also DM'd if dm is at True. By default no reason.
+* **reason:** Reason for kicking the user. This is the one that will be displayed in the Audit Log but also DM'd to the member if dm is at True. By default no reason.
 * **dm:** Sets if the user will be DM'd about the kick. False by default.
 
 ***
@@ -62,7 +62,7 @@ Bans a member and DMs them (or not)
 *Parameters:*
 * **member:** Member to be banned (required)
 * **delete_message_days:** Sets that messages less than x days will be deleted. By default 0 (none), max. 7.
-* **reason:** Reason for kicking the user. This is the one that will be displayed in the Audit Log but also DM'd if dm is at True. By default no reason.
+* **reason:** Reason for banning the user. This is the one that will be displayed in the Audit Log but also DM'd to the member if dm is at True. By default no reason.
 * **dm:** Sets if the user will be DM'd about the kick. False by default.
 
 
