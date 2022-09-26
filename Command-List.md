@@ -2,8 +2,8 @@
 
 Note: permissions needed are "or" (meaning that for example if "Administrator" and "Timeout Members" is indicated, you only need one of those to use the command)
 
-# Bot Settings
-## /set_archive_role
+## Bot Settings
+### /set_archive_role
 Sets the role which serves for having people see archived channels.
 
 *Permissions needed:*
@@ -14,7 +14,7 @@ Sets the role which serves for having people see archived channels.
 *Parameters:*
 * **role:** The archive role in the server
 
-## /set_log_channel
+### /set_log_channel
 Sets the channel which serves as a log for admins.
 
 *Permissions needed:*
