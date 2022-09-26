@@ -58,7 +58,7 @@ those are features that were low in priority to get them out this month, or that
 * word blacklisting (reporting automatically a message if it contains a blacklisted word)
 * maybe some fun games stuff if i can figure it out!
 * a web dashboard would be cool af too but i need to figure it out and that would probably be a v2.0.0 kinda thing so itll be in a long time
-* i probably can't have the bot open for every server because of the presence stuff but i'll figure something out eventually!
+* i probably can't have the bot open to add for every server because of the presence stuff but i'll figure something out eventually!
 * optimizing/refactoring the code even more because i've done all this in a kinda rush LMAO including putting logging for errors and stuff
 ------------------------------------------------------------------------
 # previous versions
