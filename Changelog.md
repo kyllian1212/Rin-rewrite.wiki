@@ -35,7 +35,7 @@
 * changed the reaction listener from `on_reaction_add` to `on_raw_reaction_add`, which means every message, no matter when it has been sent, is now able to be reported.
 * displayed user roles in a reported message are now mentions (which means it should adapt in the report if a role that person has is renamed or color changed in the future)
 * added message creation date/time to the report (its unix timestamped so it should display correctly depending on which timezone you're in)
-* the reported date/time cannot be timestamped so i added the timezone in
+* the reported date/time cannot be timestamped so i added a timezone indication
 
 ## **default song library**
 * added 5 songs in the default song library:
@@ -44,8 +44,8 @@
   * Gonna Be Good by Madeon (length not exact because it's not out yet)
   * Shepherdess by Porter Robinson
   * Everything Goes On by Porter Robinson
-* fixed Particle Arts length (was 2:58 instead of 3:54 idk why)
-* same thing for EON BREAK (also 2:58 instead of 3:40 wtf)
+* fixed Particle Arts length (was 2:58 instead of 3:54)
+* same thing for EON BREAK (also 2:58 instead of 3:40)
 
 ## **features planned for future versions (v1.1.0 etc.)**
 those are features that were low in priority to get them out this month, or that i wasn't able to figure out how to do yet:
@@ -53,7 +53,7 @@ those are features that were low in priority to get them out this month, or that
 * song progress indicated in rin's presence
 * more songs in the default song library if any super cool porter & madeon songs release by then
 * **/get_pronouns_role**: allows members to set their own pronouns, creating a new role if it hasn't been added to anyone before (was planned for this version but still need to think on how to make it work in multiple servers)
-* **/rename_channel**: just a quick rename channel feature shortcut instead of having to go through the discord menus etc
+* **/rename_channel**: just a quick rename channel feature shortcut instead of having to go through the discord menus etc.
 * streaming music in voice chat
 * word blacklisting (reporting automatically a message if it contains a blacklisted word)
 * maybe some fun games stuff if i can figure it out!
