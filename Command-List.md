@@ -142,14 +142,14 @@ Makes the bot say anything (but with text-to-speech).
 *Permissions needed:*
 * Administrator
 
-***
-
 ## Song Presence/Library
 ### /add_song_to_presence_queue
 Adds a song in the presence queue for Rin to listen to. Limited to 3 tracks per user.
 
 *Parameters:*
 * **url:** URL of the song (Spotify only, single tracks only. No full albums or playlists links)
+
+***
 
 ### /check_song_presence
 Displays the queued songs for display on presence.
@@ -159,6 +159,17 @@ Displays the queued songs for display on presence.
 
 *Parameters:*
 * **archive:** Shows the list of songs that were already played by the bot. False by default.
+
+***
+
+### /delete_song_from_presence_queue
+Removes a song from the queue.
+
+*Permissions needed:*
+* Administrator
+
+*Parameters:*
+* **id:** Song ID to be removed (the song number when you do /check_presence_queue). Required.
 
 ## Other
 ### /info
