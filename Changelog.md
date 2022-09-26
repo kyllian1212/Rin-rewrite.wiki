@@ -1,7 +1,3 @@
-# previous versions
-the changelog for previous versions of the bot is available here: https://github.com/kyllian1212/Rin/blob/master/changelog.md
-
-------------------------------------------------------------------------
 # v1.0.0 - 26/09/2022
 
 ## **huge bot changes**
@@ -65,3 +61,6 @@ those are features that were low in priority to get them out this month, or that
 * a web dashboard would be cool af too but i need to figure it out and that would probably be a v2.0.0 kinda thing so itll be in a long time
 * i probably can't have the bot open for every server because of the presence stuff but i'll figure something out eventually!
 * optimizing/refactoring the code even more because i've done all this in a kinda rush LMAO
+------------------------------------------------------------------------
+# previous versions
+the changelog for previous versions of the bot is available here: https://github.com/kyllian1212/Rin/blob/master/changelog.md
