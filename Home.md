@@ -1,4 +1,1 @@
-# Changelog
-https://github.com/kyllian1212/Rin-rewrite/wiki/Changelog
-
-# Commands Help
+Check the sidebar for the changelog and commands list!
