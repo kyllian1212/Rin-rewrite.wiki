@@ -23,6 +23,13 @@ Sets the channel which serves as a log for admins.
 *Parameters:*
 * **channel:** The channel in which reports are sent
 
+***
+
+### /rebuild_database
+Deletes the database of the bot entirely and rebuilds it. **THIS ENTIRELY CLEARS THE DATABASE OF THE BOT SO IT MUST BE USED AS A LAST RESORT AND IF YOU HAVE A BACKUP**
+
+*Permissions needed:*
+* Bot owner
 
 ## Moderation
 ### /rin_timeout
