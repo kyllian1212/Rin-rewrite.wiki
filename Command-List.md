@@ -40,6 +40,8 @@ Reports the message to the log channel (if set, otherwise will show an error).
 * Administrator (for reporting & deleting messages)
 * Manage Messages (for reporting & deleting messages)
 
+***
+
 ### /rin_timeout
 Times out a member (for up to 28 days) and DMs them (or not).
 
