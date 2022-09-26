@@ -31,7 +31,7 @@ Deletes the database of the bot entirely and rebuilds it. **THIS ENTIRELY CLEARS
 *Permissions needed:*
 * Bot owner
 
-## Moderation
+## Moderation & Server Settings
 ### /rin_timeout
 Times out a member (for up to 28 days) and DMs them (or not).
 
@@ -75,6 +75,30 @@ Bans a member and DMs them (or not).
 * **delete_message_days:** Sets that messages less than x days will be deleted. By default 0 (none), max. 7.
 * **reason:** Reason for banning the user. This is the one that will be displayed in the Audit Log but also DM'd to the member if dm is at True. By default no reason.
 * **dm:** Sets if the user will be DM'd about the kick. False by default.
+
+***
+
+### /archive
+Archives the channel this command is executed from, setting the appropriate permissions and moving it to the category of your choice.
+
+*Permissions needed:*
+* Administrator
+* Manage Channels
+
+*Parameters:*
+* **category:** Sets the category in which the channel will be moved to (at the top). Required.
+
+*** 
+
+### /unarchive
+Unarchives the channel this command is executed from, removing the archive role permissions and making it available to everyone again.
+
+*Permissions needed:*
+* Administrator
+* Manage Channels
+
+*Parameters:*
+* **category:** Sets the category in which the channel will be moved to (at the bottom). Required.
 
 ## Fun
 ### /fiftyfifty
