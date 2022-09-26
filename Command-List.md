@@ -2,6 +2,26 @@
 
 Note: permissions needed are "or" (meaning that for example if "Administrator" and "Timeout Members" is indicated, you only need one of those to use the command)
 
+# Bot Settings
+## /set_archive_role
+Sets the role which serves for having people see archived channels.
+
+*Permissions needed:*
+* Administrator
+
+*Parameters:*
+* **role:** The archive role in the server
+
+## /set_log_channel
+Sets the channel which serves as a log for admins.
+
+*Permissions needed:*
+* Administrator
+
+*Parameters:*
+* **channel:** The channel in which reports are sent
+
+
 ## Moderation
 ### /rin_timeout
 Times out a member (for up to 28 days) and DMs them (or not).
