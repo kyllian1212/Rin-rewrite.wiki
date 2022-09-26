@@ -9,6 +9,8 @@ Sets the role which serves for having people see archived channels.
 *Permissions needed:*
 * Administrator
 
+***
+
 *Parameters:*
 * **role:** The archive role in the server
 
