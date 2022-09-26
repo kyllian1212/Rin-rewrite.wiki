@@ -173,6 +173,14 @@ Removes a song from the queue.
 *Parameters:*
 * **id:** Song ID to be removed (the song number when you do /check_presence_queue). Required.
 
+***
+
+### /rebuild_song_library
+Deletes the entire song library and rebuilds it (including the user submitted one).
+
+*Permissions needed:*
+* Administrator
+
 ## Other
 ### /info
 Displays the bot info.
