@@ -4,7 +4,7 @@ Note: permissions needed are "or" (meaning that for example if "Administrator" a
 
 ## Moderation
 ### /rin_timeout
-Times out a member (for up to 28 days) and DMs them (or not)
+Times out a member (for up to 28 days) and DMs them (or not).
 
 *Permissions needed:*
 * Administrator
@@ -21,7 +21,7 @@ Times out a member (for up to 28 days) and DMs them (or not)
 ***
 
 ### /rin_kick
-Kicks a member and DMs them (or not)
+Kicks a member and DMs them (or not).
 
 *Permissions needed:*
 * Administrator
@@ -35,7 +35,7 @@ Kicks a member and DMs them (or not)
 ***
 
 ### /rin_ban
-Bans a member and DMs them (or not)
+Bans a member and DMs them (or not).
 
 *Permissions needed:*
 * Administrator
@@ -54,7 +54,7 @@ Randomly chooses between 'Yes' or 'No', with an exact 50% probabilty on each sid
 ***
 
 ### /roll
-Rolls a dice (1d6 by default)
+Rolls a dice (1d6 by default).
 
 *Parameters:*
 * **number_of_dices**: Number of dices that will be thrown. By default 1, min. 1, max. 100.
@@ -64,6 +64,24 @@ Rolls a dice (1d6 by default)
 
 ### /october18
 Displays Rin's dad message to her.
+
+***
+
+### !!say <text>
+Makes the bot say anything.
+
+*Permissions needed:*
+* Administrator
+
+***
+
+### !!saytts <text>
+Makes the bot say anything (but with text-to-speech).
+
+*Permissions needed:*
+* Administrator
+
+***
 
 ## Other
 ### /info
