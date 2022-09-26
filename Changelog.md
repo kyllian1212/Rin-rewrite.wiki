@@ -49,7 +49,6 @@
 
 ## **features planned for future versions (v1.1.0 etc.)**
 those are features that were low in priority to get them out this month, or that i wasn't able to figure out how to do yet:
-* tons of code optimisation etc lol
 * support for more music platforms (apple music, soundcloud...) for **/add_song_to_presence_queue**, and members being able to delete songs they added in the queue (eg. if they added some by accident)
 * song progress indicated in rin's presence
 * more songs in the default song library if any super cool porter & madeon songs release by then
@@ -60,7 +59,7 @@ those are features that were low in priority to get them out this month, or that
 * maybe some fun games stuff if i can figure it out!
 * a web dashboard would be cool af too but i need to figure it out and that would probably be a v2.0.0 kinda thing so itll be in a long time
 * i probably can't have the bot open for every server because of the presence stuff but i'll figure something out eventually!
-* optimizing/refactoring the code even more because i've done all this in a kinda rush LMAO
+* optimizing/refactoring the code even more because i've done all this in a kinda rush LMAO including putting logging for errors and stuff
 ------------------------------------------------------------------------
 # previous versions
 the changelog for previous versions of the bot is available here: https://github.com/kyllian1212/Rin/blob/master/changelog.md
