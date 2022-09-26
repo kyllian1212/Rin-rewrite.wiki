@@ -1,1 +1,1 @@
-Check the sidebar for the changelog and command list!
+check the sidebar for the changelog and command list!
