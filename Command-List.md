@@ -32,6 +32,14 @@ Deletes the database of the bot entirely and rebuilds it. **THIS ENTIRELY CLEARS
 * Bot owner
 
 ## Moderation & Server Settings
+### 🚫 (reaction to a message)
+Reports the message to the log channel (if set, otherwise will show an error).
+
+*Permissions needed:*
+* None (for reporting messages)
+* Administrator (for reporting & deleting messages)
+* Manage Messages (for reporting & deleting messages)
+
 ### /rin_timeout
 Times out a member (for up to 28 days) and DMs them (or not).
 
@@ -79,7 +87,7 @@ Bans a member and DMs them (or not).
 ***
 
 ### /archive
-Archives the channel this command is executed from, setting the appropriate permissions and moving it to the category of your choice.
+Archives the channel this command is executed from, setting the appropriate permissions and moving it to the category of your choice (if role is set, otherwise will display an error).
 
 *Permissions needed:*
 * Administrator
@@ -91,7 +99,7 @@ Archives the channel this command is executed from, setting the appropriate perm
 *** 
 
 ### /unarchive
-Unarchives the channel this command is executed from, removing the archive role permissions and making it available to everyone again.
+Unarchives the channel this command is executed from, removing the archive role permissions and making it available to everyone again (if role is set, otherwise will display an error).
 
 *Permissions needed:*
 * Administrator
@@ -135,6 +143,22 @@ Makes the bot say anything (but with text-to-speech).
 * Administrator
 
 ***
+
+## Song Presence/Library
+### /add_song_to_presence_queue
+Adds a song in the presence queue for Rin to listen to. Limited to 3 tracks per user.
+
+*Parameters:*
+* **url:** URL of the song (Spotify only, single tracks only. No full albums or playlists links)
+
+### /check_song_presence
+Displays the queued songs for display on presence.
+
+*Permissions needed:*
+* Administrator
+
+*Parameters:*
+* **archive:** Shows the list of songs that were already played by the bot. False by default.
 
 ## Other
 ### /info
