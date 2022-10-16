@@ -146,7 +146,7 @@ Makes the bot say anything (but with text-to-speech).
 
 ## Song Presence/Library
 ### /add_song_to_presence_queue
-Adds a song in the presence queue for Rin to listen to. Limited to 3 tracks per user.
+Adds a song in the presence queue for Rin to listen to. Limited to 3 tracks per user, and max. 15 minutes long tracks.
 
 *Parameters:*
 * **url:** URL of the song (Spotify only, single tracks only. No full albums or playlists links)
