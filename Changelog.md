@@ -1,6 +1,6 @@
 # v1.0.1 - 16/10/2022
 * added timestamps to the archive of `/check_presence_queue`
-* added a 15 minute time limit for songs to add for `/add_song_to_presence_queue` to avoid abuse
+* added a 15 minute time limit for songs added for `/add_song_to_presence_queue` to avoid abuse
 * updated second sky 2022 poster for countdown
 * fixed a wrong link for `/help`
 * fixed reports not showing up when reporting a message when a user is not on the server and/or when a user has the default discord profile picture
