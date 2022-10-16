@@ -3,7 +3,7 @@
 * added a 15 minute time limit for songs to add for `/add_song_to_presence_queue` to avoid abuse
 * updated second sky 2022 poster for countdown
 * fixed a wrong link for `/help`
-* fixed reports not showing up when reporting a message in the cases where the user has left the server and/or the user has a default discord profile picture
+* fixed reports not showing up when reporting a message when a user is not on the server and/or when a user has the default discord profile picture
 
 # v1.0.0 - 26/09/2022
 
