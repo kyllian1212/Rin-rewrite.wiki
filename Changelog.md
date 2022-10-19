@@ -1,3 +1,6 @@
+# v1.0.2 - 19/10/2022
+* updated second sky 2022 poster for countdown (again)
+
 # v1.0.1 - 16/10/2022
 * added timestamps to the archive of `/check_presence_queue`
 * added a 15 minute time limit for songs added via `/add_song_to_presence_queue` to avoid abuse
