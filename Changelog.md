@@ -41,7 +41,7 @@
 ## **some cool changes**
 * **/roll**: you are now able to roll any number and any dice you want instead of just a 1d6 dice (min 1d1, max 100d100)
 * **!!say and !!saytts**: both are now dependant on having the "Administrator" permission instead of depending on a specific role
-* deleted **!!changelog** because tbh this was a kinda useless commands
+* deleted **!!changelog** because tbh this was a kinda useless command
 * added a temporary countdown for second sky 2022 (this is specifically for PRD)
 
 ## **reporting messages**
