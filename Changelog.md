@@ -1,3 +1,5 @@
+(date format is dd/mm/yyyy)
+
 # v1.0.3 - 21/10/2022
 * same thing
 
