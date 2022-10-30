@@ -1,5 +1,9 @@
 (date format is dd/mm/yyyy)
 
+# v1.0.4 - 30/10/2022
+* removed second sky countdown
+* fixed some wording on check_presence_queue
+
 # v1.0.3 - 21/10/2022
 * same thing
 
