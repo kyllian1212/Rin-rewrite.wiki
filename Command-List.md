@@ -130,6 +130,11 @@ Displays Rin's dad message to her.
 
 ***
 
+### /irene
+Displays a cute picture (requested by https://twitter.com/pisspainting)
+
+***
+
 ### !!say <text>
 Makes the bot say anything.
 
