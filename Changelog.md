@@ -1,5 +1,10 @@
 (date format is dd/mm/yyyy)
 
+# v1.0.5 - 31/10/2022
+* added /irene which displays a cute picture (requested by https://twitter.com/pisspainting)
+* added a small message about role hierarchy in the moderation stuff in case a user has a role which is higher than the one the bot has
+* fixed a few moderation description inaccuracies
+
 # v1.0.4 - 30/10/2022
 * removed second sky countdown
 * fixed some wording on /check_presence_queue
