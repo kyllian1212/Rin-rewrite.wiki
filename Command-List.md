@@ -1,6 +1,4 @@
-# Commands
-
-## Bot Settings
+# Bot Settings
 ### /set_archive_role
 Sets the role which serves for having people see archived channels.
 
@@ -29,7 +27,7 @@ Deletes the database of the bot entirely and rebuilds it. **THIS ENTIRELY CLEARS
 *Permissions needed:*
 * Bot owner
 
-## Music in Voice/Stage Channels
+# Music in Voice/Stage Channels
 (You need to be in a voice channel to use most commands here)
 ### **/connect**
 Connects to a voice channel.
@@ -139,7 +137,7 @@ Sets the channel in which tracklists will be sent.
 *Parameters:*
 * **channel:** The channel in which tracklists will be sent. Required.
 
-## Moderation & Server Settings
+# Moderation & Server Settings
 ### 🚫 (reaction to a message)
 Reports the message to the log channel (if set, otherwise will show an error).
 
@@ -232,7 +230,7 @@ Renames the selected channel, or the channel you're in if none is selected.
 * **text_channel:** The channel you want to rename.
 * **channel_name:** The new channel name. Required.
 
-## Fun
+# Fun
 ### /fiftyfifty
 Randomly chooses between 'Yes' or 'No', with an exact 50% probabilty on each side.
 
