@@ -306,7 +306,7 @@ Deletes the entire song library and rebuilds it (including the user submitted on
 *Permissions needed:*
 * Administrator
 
-## Other
+# Other
 ### /info
 Displays the bot info.
 
