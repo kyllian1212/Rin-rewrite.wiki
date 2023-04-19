@@ -17,7 +17,7 @@
 
 ## **moderation updates**
 * the bot will now log bans, unbans and timeouts to the log channel. this is toggleable via the **/toggle_moderation_log** command
-* the report function now automatically uploads attchments and has a "jump to context" button to get back to where the message was in chat - again big thanks to [edwardsew](https://github.com/edwardsew)!
+* the report function now automatically uploads attchments in logs and has a "jump to context" button to get back to where the message was in chat - again big thanks to [edwardsew](https://github.com/edwardsew)!
 * added **/rename_channel** command to quickly rename a channel without having to go through the menu
 
 ## **song library**
