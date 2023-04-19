@@ -54,12 +54,12 @@ Connects to a voice channel.
 *** 
 
 ### **/disconnect**
-Disconnects the bot from the voice channel. You need to be in a voice channel to use this command.
+Disconnects the bot from the voice channel.
 
 ***
 
 ### **/play**
-Plays a file or link in the voice channel you are currently in, or adds it to the queue if not. You ne
+Plays a file or link in the voice channel you are currently in, or adds it to the queue if not.
 
 *Parameters:*
 * **attachment:** File to upload. Required (if link is not used).
