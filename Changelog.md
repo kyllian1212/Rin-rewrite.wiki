@@ -20,7 +20,7 @@
 * the report function now automatically uploads attchments in logs and has a "jump to context" button to get back to where the message was in chat - again big thanks to [edwardsew](https://github.com/edwardsew)!
 * added **/rename_channel** command to quickly rename a channel without having to go through the menu
 
-## **song library**
+## **default song library**
 * added to the default song library:
   * Still Here (with the ones that I came with) by Skrillex, Porter Robinson and Bibi Bourelly
   * Musician (Part 2) by Porter Robinson
