@@ -11,7 +11,7 @@
 
 ## **Musique**
 * main part of the update - the bot can now play music on voice & stage channels! currently only from attachments and links containing a file (so not youtube or other streaming services, though that may come eventually). there also is a queue system so you can play multiple songs in a row. huge thanks to [toxin-x](https://github.com/toxin-x) for the help on this, notably on the metadata, queue and tracklisting part of it all
-* added commands **/connect**, **/disconnect**, **/play**, **/seek**, **/pitch**, **/pause**, **/resume**, **/skip**, **/stop**, **/song**, **/queue**, **/loop**, **/shuffle** and **/move**. they are only usable when you are in a voice channel. more details in the commands section
+* added commands **/connect**, **/disconnect**, **/play**, **/seek**, **/pitch**, **/pause**, **/resume**, **/skip**, **/stop**, **/song**, **/queue**, **/loop**, **/shuffle** and **/move**. they are only usable when you are in a voice (or stage) channel. more details in the commands section
 * the bot is able to progressively display a tracklist in a specified channel if the file is uploaded with a .json! the channel in which the tracklisting will be displayed is set via the **/set_tracklist_channel** command and it can only be edited by an administrator. this can be super useful for url fests notably!
 * more fun music features coming soon!
 
