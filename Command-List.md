@@ -27,6 +27,25 @@ Deletes the database of the bot entirely and rebuilds it. **THIS ENTIRELY CLEARS
 *Permissions needed:*
 * Bot owner
 
+***
+
+### **/set_tracklist_channel**
+Sets the channel in which tracklists will be sent.
+
+*Permissions needed:*
+* Administrator
+
+*Parameters:*
+* **channel:** The channel in which tracklists will be sent. Required.
+
+***
+
+### /toggle_moderation_log
+Toggles bans and timeouts showing up in the log channel (if set).
+
+*Permissions needed:*
+* Administrator
+
 # Music in Voice/Stage Channels
 (You need to be in a voice channel to use most commands here)
 ### **/connect**
@@ -126,17 +145,6 @@ Moves a song in queue to another position.
 * **song_position_before:** Song you want to move. Required.
 * **song_position_after:** Where in the queue you want to move that song. Required.
 
-***
-
-### **/set_tracklist_channel**
-Sets the channel in which tracklists will be sent.
-
-*Permissions needed:*
-* Administrator
-
-*Parameters:*
-* **channel:** The channel in which tracklists will be sent. Required.
-
 # Moderation & Server Settings
 ### 🚫 (reaction to a message)
 Reports the message to the log channel (if set, otherwise will show an error).
@@ -144,14 +152,6 @@ Reports the message to the log channel (if set, otherwise will show an error).
 *Permissions needed:*
 * None (for reporting messages)
 * Manage Messages (for reporting & deleting messages)
-
-***
-
-### /toggle_moderation_log
-Toggles bans and timeouts showing up in the log channel (if set).
-
-*Permissions needed:*
-* Administrator
 
 ***
 
@@ -269,7 +269,7 @@ Makes the bot say anything (but with text-to-speech).
 *Permissions needed:*
 * Administrator
 
-## Song Presence/Library
+# Song Presence/Library
 ### /add_song_to_presence_queue
 Adds a song in the presence queue for Rin to listen to. Limited to 3 tracks per user, and max. 15 minutes long tracks.
 
