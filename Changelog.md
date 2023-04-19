@@ -34,6 +34,7 @@
 ## **small bugfixes**
 * fixed a bug where the kick, ban and timeout commands could only be used by members with the administrator permissions exclusively and nobody else even with the proper moderate/kick/ban permissions enabled
 * fixed a bug with timeout length not working properly
+* adding any reaction other than 🚫 without having set a log channel should no longer prompt the "There are no log channel set for this server" message to appear
 * fixed a few inaccurate descriptions and messages
 ------------------------------------------------------------------------
 # v1.0.5 - 31/10/2022
