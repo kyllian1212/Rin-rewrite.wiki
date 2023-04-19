@@ -1,7 +1,5 @@
 # Commands
 
-Note: permissions needed are "or" (meaning that for example if "Administrator" and "Timeout Members" is indicated, you only need one of those to use the command)
-
 ## Bot Settings
 ### /set_archive_role
 Sets the role which serves for having people see archived channels.
@@ -31,13 +29,122 @@ Deletes the database of the bot entirely and rebuilds it. **THIS ENTIRELY CLEARS
 *Permissions needed:*
 * Bot owner
 
+## Music in Voice/Stage Channels
+(You need to be in a voice channel to use most commands here)
+### **/connect**
+Connects to a voice channel.
+
+*** 
+
+### **/disconnect**
+Disconnects the bot from the voice channel. You need to be in a voice channel to use this command.
+
+***
+
+### **/play**
+Plays a file or link in the voice channel you are currently in, or adds it to the queue if not. You ne
+
+*Parameters:*
+* **attachment:** File to upload. Required (if link is not used).
+* **link:** A link to an audio or video file. Needs to be an actual file, ie. not a YouTube video or a streaming service link. Required (if attachment is not used).
+* **verbose:** Show all metadata when file is playing
+* **tracklist:** A .json attachment containing a tracklist (made on a specific website)
+* **position:** Sets which position in the queue you want to add that song
+
+***
+
+### **/seek**
+Sets the play position to the specified timestamp
+
+*Parameters:*
+* **timestamp:** Play position (in seconds)
+
+***
+
+### **/pitch**
+Changes the pitch of the song currently playing (experimental).
+
+*Parameters:*
+* **pitch:** Song pitch (between 0.5 and 2)
+
+***
+
+### **/pause**
+Pauses the current playing file.
+
+***
+
+### **/resume**
+Resumes the current playing file.
+
+***
+
+### **/skip**
+Skips the file and goes to the next song in queue.
+
+***
+
+### **/stop**
+Stops playing and clears the queue.
+
+***
+
+### **/song**
+Gets info on a song.
+
+*Parameters:*
+* **queue_position:** Which song in the queue you want to get info for. Defaults to 0 if not indicated (for the currently playing song)
+
+***
+
+### **/queue**
+Displays the queue of songs and loop setting.
+
+*Parameters:*
+* **page:** Page number of the queue. Defaults to first page.
+
+***
+
+### **/loop**
+Changes the loop setting.
+
+*Parameters:*
+* **queue_setting:**
+  * *Disabled:* Queue will not loop and will end after the last song is played
+  * *Queue:* Queue will loop
+  * *Song:* Current playing song will loop
+
+***
+
+### **/shuffle**
+Shuffles the queue.
+
+***
+
+### **/move**
+Moves a song in queue to another position.
+
+*Parameters:*
+* **song_position_before:** Song you want to move. Required.
+* **song_position_after:** Where in the queue you want to move that song. Required.
+
+***
+
+### **/set_tracklist_channel**
+Sets the channel in which tracklists will be sent.
+
+*Permissions needed:*
+* Administrator
+
+*Parameters:*
+* **channel:** The channel in which tracklists will be sent. Required.
+
 ## Moderation & Server Settings
 ### 🚫 (reaction to a message)
 Reports the message to the log channel (if set, otherwise will show an error).
 
 *Permissions needed:*
 * None (for reporting messages)
-* Administrator (for reporting & deleting messages)
 * Manage Messages (for reporting & deleting messages)
 
 ***
@@ -46,7 +153,6 @@ Reports the message to the log channel (if set, otherwise will show an error).
 Times out a member (for up to 28 days) and DMs them (or not).
 
 *Permissions needed:*
-* Administrator
 * Timeout Members
 
 *Parameters:*
@@ -63,7 +169,6 @@ Times out a member (for up to 28 days) and DMs them (or not).
 Kicks a member and DMs them (or not).
 
 *Permissions needed:*
-* Administrator
 * Kick Members
 
 *Parameters:*
@@ -77,7 +182,6 @@ Kicks a member and DMs them (or not).
 Bans a member and DMs them (or not).
 
 *Permissions needed:*
-* Administrator
 * Ban Members
 
 *Parameters:*
@@ -92,7 +196,6 @@ Bans a member and DMs them (or not).
 Archives the channel this command is executed from, setting the appropriate permissions and moving it to the category of your choice (if role is set, otherwise will display an error).
 
 *Permissions needed:*
-* Administrator
 * Manage Channels
 
 *Parameters:*
@@ -104,11 +207,22 @@ Archives the channel this command is executed from, setting the appropriate perm
 Unarchives the channel this command is executed from, removing the archive role permissions and making it available to everyone again (if role is set, otherwise will display an error).
 
 *Permissions needed:*
-* Administrator
 * Manage Channels
 
 *Parameters:*
 * **category:** Sets the category in which the channel will be moved to (at the bottom). Required.
+
+*** 
+
+### /rename_channel
+Renames the selected channel, or the channel you're in if none is selected.
+
+*Permissions needed:*
+* Manage channels
+
+*Parameters:*
+* **text_channel:** The channel you want to rename.
+* **channel_name:** The new channel name. Required.
 
 ## Fun
 ### /fiftyfifty
