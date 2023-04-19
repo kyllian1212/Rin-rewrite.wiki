@@ -149,6 +149,14 @@ Reports the message to the log channel (if set, otherwise will show an error).
 
 ***
 
+### /toggle_moderation_log
+Toggles bans and timeouts showing up in the log channel (if set).
+
+*Permissions needed:*
+* Administrator
+
+***
+
 ### /rin_timeout
 Times out a member (for up to 28 days) and DMs them (or not).
 
