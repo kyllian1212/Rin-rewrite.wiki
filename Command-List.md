@@ -1,50 +1,14 @@
+*NOTE: 🔴 denotes a required parameter, 🔵 a optional one.*
+
 # Bot Settings
-### /set_archive_role
-Sets the role which serves for having people see archived channels.
 
-*Permissions needed:*
-* Administrator
-
-*Parameters:*
-* **role:** The archive role in the server
-
-***
-
-### /set_log_channel
-Sets the channel which serves as a log for admins.
-
-*Permissions needed:*
-* Administrator
-
-*Parameters:*
-* **channel:** The channel in which reports are sent
-
-***
-
-### /rebuild_database
-Deletes the database of the bot entirely and rebuilds it. **THIS ENTIRELY CLEARS THE DATABASE OF THE BOT SO IT MUST BE USED AS A LAST RESORT AND IF YOU HAVE A BACKUP**
-
-*Permissions needed:*
-* Bot owner
-
-***
-
-### **/set_tracklist_channel**
-Sets the channel in which tracklists will be sent.
-
-*Permissions needed:*
-* Administrator
-
-*Parameters:*
-* **channel:** The channel in which tracklists will be sent. Required.
-
-***
-
-### /toggle_moderation_log
-Toggles bans and timeouts showing up in the log channel (if set).
-
-*Permissions needed:*
-* Administrator
+| Commands | Description | Permissions needed | Parameters
+| --- | --- | --- | --- |
+| **/set_archive_role** | Sets the role which serves for having people see archived channels. | Administrator | 🔴 **role:** The archive role in the server
+| **/set_log_channel** | Sets the channel which serves as a log for admins. | Administrator | 🔴 **channel:** The channel in which reports are sent
+| **/rebuild_database** | Deletes the database of the bot entirely and rebuilds it. **THIS ENTIRELY CLEARS THE DATABASE OF THE BOT SO IT MUST BE USED AS A LAST RESORT AND IF YOU HAVE A BACKUP** | Bot owner
+| **/set_tracklist_channel** | Sets the channel in which tracklists will be sent. | Administrator | 🔴 **channel:** The channel in which tracklists will be sent
+| **/toggle_moderation_log** | Toggles bans and timeouts showing up in the log channel (if set). | Administrator |
 
 # Music in Voice/Stage Channels
 (You need to be in a voice channel to use most commands here)
