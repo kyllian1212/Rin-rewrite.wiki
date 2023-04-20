@@ -18,7 +18,7 @@
 | **/connect** | Connects to a voice channel.
 | **/disconnect** | Disconnects the bot from the voice channel.
 | **/play** | Plays a file or link in the voice channel you are currently in, or adds it to the queue if not. | | 🔴🔵 **attachment:** File to upload. Required if link is not used<br />🔴🔵 **link:** A link to an audio or video file. Needs to be an actual file, ie. not a YouTube video or a streaming service link. Required if attachment is not used<br />🔵 **verbose:** Show all metadata when file is playing<br />🔵 **tracklist:** A .json attachment containing a tracklist (made on a specific website)<br />🔵 **position:** Sets which position in the queue you want to add that song
-| **/seek** | Sets the play position to the specified timestamp | | 🔴 **timestamp:** Play position (in seconds)
+| **/seek** | Sets the play position to the specified timestamp. | | 🔴 **timestamp:** Play position (in seconds)
 | **/pitch** | Changes the pitch of the song currently playing (experimental). | | 🔴 **pitch:** Song pitch (between 0.5 and 2)
 | **/pause** | Pauses the current playing file.
 | **/resume** | Resumes the current playing file.
