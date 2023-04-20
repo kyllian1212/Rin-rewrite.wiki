@@ -12,102 +12,23 @@
 
 # Music in Voice/Stage Channels
 (You need to be in a voice channel to use most commands here)
-### **/connect**
-Connects to a voice channel.
 
-*** 
-
-### **/disconnect**
-Disconnects the bot from the voice channel.
-
-***
-
-### **/play**
-Plays a file or link in the voice channel you are currently in, or adds it to the queue if not.
-
-*Parameters:*
-* **attachment:** File to upload. Required (if link is not used).
-* **link:** A link to an audio or video file. Needs to be an actual file, ie. not a YouTube video or a streaming service link. Required (if attachment is not used).
-* **verbose:** Show all metadata when file is playing
-* **tracklist:** A .json attachment containing a tracklist (made on a specific website)
-* **position:** Sets which position in the queue you want to add that song
-
-***
-
-### **/seek**
-Sets the play position to the specified timestamp
-
-*Parameters:*
-* **timestamp:** Play position (in seconds)
-
-***
-
-### **/pitch**
-Changes the pitch of the song currently playing (experimental).
-
-*Parameters:*
-* **pitch:** Song pitch (between 0.5 and 2)
-
-***
-
-### **/pause**
-Pauses the current playing file.
-
-***
-
-### **/resume**
-Resumes the current playing file.
-
-***
-
-### **/skip**
-Skips the file and goes to the next song in queue.
-
-***
-
-### **/stop**
-Stops playing and clears the queue.
-
-***
-
-### **/song**
-Gets info on a song.
-
-*Parameters:*
-* **queue_position:** Which song in the queue you want to get info for. Defaults to 0 if not indicated (for the currently playing song)
-
-***
-
-### **/queue**
-Displays the queue of songs and loop setting.
-
-*Parameters:*
-* **page:** Page number of the queue. Defaults to first page.
-
-***
-
-### **/loop**
-Changes the loop setting.
-
-*Parameters:*
-* **queue_setting:**
-  * *Disabled:* Queue will not loop and will end after the last song is played
-  * *Queue:* Queue will loop
-  * *Song:* Current playing song will loop
-
-***
-
-### **/shuffle**
-Shuffles the queue.
-
-***
-
-### **/move**
-Moves a song in queue to another position.
-
-*Parameters:*
-* **song_position_before:** Song you want to move. Required.
-* **song_position_after:** Where in the queue you want to move that song. Required.
+| Commands | Description | Permissions needed | Parameters
+| --- | --- | --- | --- |
+| **/connect** | Connects to a voice channel.
+| **/disconnect** | Disconnects the bot from the voice channel.
+| **/play** | Plays a file or link in the voice channel you are currently in, or adds it to the queue if not. | | 🔴🔵 **attachment:** File to upload. Required if link is not used<br />🔴🔵 **link:** A link to an audio or video file. Needs to be an actual file, ie. not a YouTube video or a streaming service link. Required if attachment is not used<br />🔵 **verbose:** Show all metadata when file is playing<br />🔵 **tracklist:** A .json attachment containing a tracklist (made on a specific website)<br />🔵 **position:** Sets which position in the queue you want to add that song
+| **/seek** | Sets the play position to the specified timestamp | | 🔴 **timestamp:** Play position (in seconds)
+| **/pitch** | Changes the pitch of the song currently playing (experimental). | | 🔴 **pitch:** Song pitch (between 0.5 and 2)
+| **/pause** | Pauses the current playing file.
+| **/resume** | Resumes the current playing file.
+| **/skip** | Skips the file and goes to the next song in queue.
+| **/stop** | Stops playing and clears the queue.
+| **/song** | Gets info on a song. | | 🔵 **queue_position:** Which song in the queue you want to get info for. Defaults to 0 if not indicated (for the currently playing song)
+| **/queue** | Displays the queue of songs and loop setting. | | 🔵 **page:** Page number of the queue. Defaults to first page.
+| **/loop** | Changes the loop setting. | | 🔴 **queue_setting:**<br />*Disabled:* Queue will not loop and will end after the last song is played<br />*Queue:* Queue will loop<br />*Song:* Current playing song will loop
+| **/shuffle** | Shuffles the queue.
+| **/move** | Moves a song in queue to another position. | | 🔴 **song_position_before:** Song you want to move<br />🔴 **song_position_after:** Where in the queue you want to move that song
 
 # Moderation & Server Settings
 ### 🚫 (reaction to a message)
