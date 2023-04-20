@@ -1,6 +1,6 @@
 (date format is dd/mm/yyyy)
 # v2.0.0 - 19/04/2023
-## **new version & background code stuff**
+### **new version & background code stuff**
 * so much of the bot has been updated both internally and new feature wise that i think it might be worth it calling this v2.0.0 instead of v1.1.0 altogether lol
 * updated discord.py from v2.0.0 to latest version v2.2.1
 * added templates for embeds, notably for error stuff right now but will probably be used for many "simple" embeds in the future to simplify code
@@ -9,18 +9,18 @@
 * added .env.example for bot setup
 * tons of code hygiene stuff - big thanks to [edwardsew](https://github.com/edwardsew) for this!
 
-## **Musique**
+### **Musique**
 * main part of the update - the bot can now play music on voice & stage channels! currently only from attachments and links containing a file (so not youtube or other streaming services, though that may come eventually). there also is a queue system so you can play multiple songs in a row. huge thanks to [toxin-x](https://github.com/toxin-x) for the help on this, notably on the metadata, queue and tracklisting part of it all
 * added commands **/connect**, **/disconnect**, **/play**, **/seek**, **/pitch**, **/pause**, **/resume**, **/skip**, **/stop**, **/song**, **/queue**, **/loop**, **/shuffle** and **/move**. they are only usable when you are in a voice (or stage) channel. more details in the commands section
 * the bot is able to progressively display a tracklist in a specified channel if the file is uploaded with a .json! the channel in which the tracklisting will be displayed is set via the **/set_tracklist_channel** command and it can only be edited by an administrator. this can be super useful for url fests notably!
 * more fun music features coming soon!
 
-## **moderation updates**
+### **moderation updates**
 * the bot will now log bans, unbans and timeouts to the log channel. this is toggleable via the **/toggle_moderation_log** command
 * the report function now automatically uploads attchments in logs and has a "jump to context" button to get back to where the message was in chat - again big thanks to [edwardsew](https://github.com/edwardsew)!
 * added **/rename_channel** command to quickly rename a channel without having to go through the menu
 
-## **default song library**
+### **default song library**
 * added to the default song library:
   * Still Here (with the ones that I came with) by Skrillex, Porter Robinson and Bibi Bourelly
   * Musician (Part 2) by Porter Robinson
@@ -31,7 +31,7 @@
   * Albatros by Madeon
   * Together by Madeon
 
-## **small bugfixes**
+### **small bugfixes**
 * fixed a bug where the kick, ban and timeout commands could only be used by members with the administrator permissions exclusively and nobody else even with the proper moderate/kick/ban permissions enabled
 * fixed a bug with timeout length not working properly
 * adding any reaction other than 🚫 without having set a log channel should no longer prompt the "There are no log channel set for this server" message to appear
