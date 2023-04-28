@@ -1,4 +1,10 @@
 (date format is dd/mm/yyyy)
+# v2.0.1 - 28/04/2023
+- fixed an issue where bans, unbans and timeouts would not show up in the log channel if the user had a default discord avatar
+- reactions should no longer cause the bot to be api rate limited (as it was previously fetching the message and the channel it was sent in every single time there was any reaction. it only fetches both if the 🚫 emoji is reacted now)
+- the bot joining a voice channel should no longer reset the bot's presence
+- slight labelling change when the bot disconnects from a voice channel due to inactivity (from 'connected for too long' to 'inactive for too long')
+
 # v2.0.0 - 19/04/2023
 ### **new version & background code stuff**
 * so much of the bot has been updated both internally and new feature wise that i think it might be worth it calling this v2.0.0 instead of v1.1.0 altogether lol
