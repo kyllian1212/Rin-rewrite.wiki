@@ -1,4 +1,7 @@
 (date format is dd/mm/yyyy)
+# v2.0.2 - 30/04/2023
+- fixed issue where the bot would crash if the person who made the bot play something in a voice channel in the first place leaves it
+
 # v2.0.1 - 28/04/2023
 - fixed an issue where bans, unbans and timeouts would not show up in the log channel if the user had a default discord avatar
 - reactions should no longer cause the bot to be api rate limited (as it was previously fetching the message and the channel it was sent in every single time there was any reaction. it only fetches both if the 🚫 emoji is reacted now)
