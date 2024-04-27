@@ -1,4 +1,7 @@
 (date format is dd/mm/yyyy)
+# v2.0.3 - 27/04/2024
+- a new update a year later! what for? just to quickly fix a vc issue related to discord's recent cdn change
+
 # v2.0.2 - 30/04/2023
 - fixed issue where the bot would crash if the person who made the bot play something in a voice channel in the first place leaves it
 
