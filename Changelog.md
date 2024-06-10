@@ -1,4 +1,7 @@
 (date format is dd/mm/yyyy)
+# v2.0.4 - 10/06/2024
+- fixed an error when reporting a message with attachments
+
 # v2.0.3 - 27/04/2024
 - a new update a year later! what for? just to quickly fix a vc issue related to discord's recent cdn change
 
