@@ -2,9 +2,9 @@
 # v2.0.5 - 16/06/2024
 * added a countdown for SMILE! :D in prd
 * added these songs to the presence:
- * Porter Robinson: Cheerleader, KNOCK YOURSELF OUT XD, Russian Roulette
- * Po-uta: Humansongs
- * Madeon: Gonna Be Good (Live Edit), All Ur Luv (with Wavedash & Toro Y Moi)
+   * Porter Robinson: Cheerleader, KNOCK YOURSELF OUT XD, Russian Roulette
+   * Po-uta: Humansongs
+   * Madeon: Gonna Be Good (Live Edit), All Ur Luv (with Wavedash & Toro Y Moi)
 
 # v2.0.4 - 10/06/2024
 * fixed an error when reporting a message with attachments
