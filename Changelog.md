@@ -1,18 +1,25 @@
 (date format is dd/mm/yyyy)
+# v2.0.5 - 16/06/2024
+* added a countdown for SMILE! :D in prd
+* added these songs to the presence:
+ * Porter Robinson: Cheerleader, KNOCK YOURSELF OUT XD, Russian Roulette
+ * Po-uta: Humansongs
+ * Madeon: Gonna Be Good (Live Edit), All Ur Luv (with Wavedash & Toro Y Moi)
+
 # v2.0.4 - 10/06/2024
-- fixed an error when reporting a message with attachments
+* fixed an error when reporting a message with attachments
 
 # v2.0.3 - 27/04/2024
-- a new update a year later! what for? just to quickly fix a vc issue related to discord's recent cdn change
+* a new update a year later! what for? just to quickly fix a vc issue related to discord's recent cdn change
 
 # v2.0.2 - 30/04/2023
-- fixed issue where the bot would crash if the person who made the bot play something in a voice channel in the first place leaves it
+* fixed issue where the bot would crash if the person who made the bot play something in a voice channel in the first place leaves it
 
 # v2.0.1 - 28/04/2023
-- fixed an issue where bans, unbans and timeouts would not show up in the log channel if the user had a default discord avatar
-- reactions should no longer cause the bot to be api rate limited (as it was previously fetching the message and the channel it was sent in every single time there was any reaction. it only fetches both if the 🚫 emoji is reacted now)
-- the bot joining a voice channel should no longer reset the bot's presence
-- slight labelling change when the bot disconnects from a voice channel due to inactivity (from 'connected for too long' to 'inactive for too long')
+* fixed an issue where bans, unbans and timeouts would not show up in the log channel if the user had a default discord avatar
+* reactions should no longer cause the bot to be api rate limited (as it was previously fetching the message and the channel it was sent in every single time there was any reaction. it only fetches both if the 🚫 emoji is reacted now)
+* the bot joining a voice channel should no longer reset the bot's presence
+* slight labelling change when the bot disconnects from a voice channel due to inactivity (from 'connected for too long' to 'inactive for too long')
 
 # v2.0.0 - 19/04/2023
 ### **new version & background code stuff**
