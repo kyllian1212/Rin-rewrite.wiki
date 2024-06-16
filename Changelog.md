@@ -1,4 +1,7 @@
 (date format is dd/mm/yyyy)
+# v2.0.6 - 16/06/2024
+* fixed list of presence songs that i accidentally broke
+
 # v2.0.5 - 16/06/2024
 * added a countdown for SMILE! :D in prd
 * added these songs to the presence:
