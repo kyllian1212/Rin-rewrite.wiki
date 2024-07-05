@@ -1,4 +1,7 @@
 (date format is dd/mm/yyyy)
+# v2.0.7 - 05/07/2024
+* adjusted countdown end time + added countdown end message
+
 # v2.0.6 - 16/06/2024
 * fixed list of presence songs that i accidentally broke
 
